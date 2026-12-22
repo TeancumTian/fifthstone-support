@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成五 — 使用条款 Terms of Use</title>
+<meta name="description" content="《成五》五子棋 App 使用条款。Terms of use for the Fifth Stone app.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: #F3EDE2; --surface: #FFFCF6; --sunken: #E9E0D0; --hair: #E3D8C4;
+    --ink: #1E1B17; --ink2: #6B6255; --ink3: #857B6C;
+    --accent: #B8432F; --accent-soft: #F4DDD2; --en-bar: #E9C79A;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #121315; --surface: #1D1F22; --sunken: #26292D; --hair: #2C2F33;
+      --ink: #ECE7DE; --ink2: #A9A399; --ink3: #8A857B;
+      --accent: #E8806B; --accent-soft: #3A221C; --en-bar: #6B4E2E;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    overflow-wrap: break-word;
+  }
+  /* 四黑一白，像图标里的五只鸟 */
+  body::before { content: ""; display: block; height: 4px; background: linear-gradient(90deg, #1E1B17 0 80%, #F7A44C 80%); }
+  main { max-width: 740px; margin: 0 auto; padding: 40px 18px 72px; }
+  h1, h2 { font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+  h1 { font-size: 30px; margin: 0; }
+  h2 { font-size: 21px; margin: 44px 0 12px; }
+  h2 .en-title { font-weight: 500; font-size: 15px; color: var(--ink2); margin-left: 8px; letter-spacing: 0; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 1.3em; margin: 0 0 12px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .hero { display: flex; gap: 18px; align-items: center; }
+  .hero img { width: 76px; height: 76px; border-radius: 18px; flex: none; box-shadow: 0 0 0 0.5px var(--hair), 0 8px 18px -12px rgba(184, 67, 47, .5); }
+  .subtitle { color: var(--ink2); font-weight: 500; margin: 2px 0 0; }
+  .tag { color: var(--ink2); font-size: 13px; margin: 6px 0 0; }
+  nav.top { margin: 24px 0 0; font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  nav.top a { padding: 5px 13px; border-radius: 999px; background: var(--surface); border: 1px solid var(--hair); text-decoration: none; white-space: nowrap; }
+  .card, .summary { background: var(--surface); border: 1px solid var(--hair); border-radius: 18px; padding: 20px 22px; margin-top: 24px; }
+  .card p:last-child, .summary p:last-child, .en:last-child { margin-bottom: 0; }
+  .summary + ul { margin-top: 16px; }
+  .en { border-left: 3px solid var(--en-bar); padding-left: 12px; color: var(--ink2); }
+  ul.en { padding-left: calc(12px + 1.3em); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+  .stat { background: var(--surface); border: 1px solid var(--hair); border-radius: 14px; padding: 14px 16px 12px; }
+  .stat b { display: block; font-size: 26px; line-height: 1.2; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .stat > span { display: block; font-size: 13px; line-height: 1.45; color: var(--ink2); }
+  .hint { font-size: 14px; color: var(--ink2); }
+  details { background: var(--surface); border: 1px solid var(--hair); border-radius: 14px; padding: 0 18px; margin: 10px 0; }
+  summary { cursor: pointer; padding: 13px 0; list-style: none; display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; flex: none; color: var(--accent); font-size: 22px; line-height: 1.25; font-weight: 400; }
+  details[open] summary::after { content: "\2212"; }
+  details[open] summary { border-bottom: 1px solid var(--hair); margin-bottom: 14px; }
+  summary .q { font-weight: 600; }
+  summary .q span { display: block; font-weight: 400; font-size: 14px; color: var(--ink2); }
+  details p { font-size: 15px; }
+  details[open] { padding-bottom: 16px; }
+  details > p:last-child { margin-bottom: 0; }
+  .back { font-size: 14px; display: inline-block; margin-bottom: 20px; text-decoration: none; }
+  .contact { font-size: 18px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--hair); font-size: 13px; color: var(--ink2); }
+  footer a { margin-right: 16px; white-space: nowrap; }
+  footer p { margin: 10px 0 0; }
+  @media (max-width: 560px) {
+    main { padding: 28px 16px 56px; }
+    h1 { font-size: 25px; }
+    h2 { font-size: 20px; }
+    h2 .en-title { display: block; margin: 2px 0 0; }
+    .hero { gap: 14px; }
+    .hero img { width: 64px; height: 64px; border-radius: 15px; }
+    .card, .summary { padding: 16px 16px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    details { padding: 0 14px; }
+  }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="./">← 成五 · 支持</a>
+  <h1>使用条款</h1>
+  <p class="subtitle" lang="en">Terms of Use · Fifth Stone</p>
+  <p class="tag">生效日期 Effective date：2026-12-22</p>
+
+  <h2>许可协议 <span class="en-title" lang="en">License</span></h2>
+  <p>你通过 Apple 的 App Store 或 TestFlight 获得本 App。使用本 App 适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">标准最终用户许可协议</a>，以及本页的补充条款；使用测试版时，还适用 Apple 的 TestFlight 条款。</p>
+  <p class="en" lang="en">You obtain this app through Apple's App Store or TestFlight. Your use of the app is governed by Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> (Standard EULA), together with the additional terms on this page; Apple's TestFlight terms also apply to beta versions.</p>
+
+  <h2>内容说明 <span class="en-title" lang="en">About the content</span></h2>
+  <p>AI 的着法、提示和复盘评价由程序在有限时间内计算得出，用来帮助练习，不保证每一次都是最好的下法。插图由 AI 生成。发现内容有错，请发邮件告诉我们，我们会在后续版本里更正。</p>
+  <p class="en" lang="en">The AI's moves, hints and review comments are computed by a program in limited time. They are there to help you practise and are not guaranteed to be the best play every time. The illustrations are AI-generated. If you find a mistake, please email us and we will correct it in a later version.</p>
+
+  <h2>内容与版权 <span class="en-title" lang="en">Content and rights</span></h2>
+  <p>课程、习题以及 App 的设计和代码由作者制作，作者保留相关权利。未经许可，请勿复制、转载或用于商业用途。你下出的棋谱归你，可以自由使用和分享。Apple、iPhone、iPad、Mac、App Store 和 TestFlight 是 Apple Inc. 的商标。</p>
+  <p class="en" lang="en">The lessons, puzzles and the app's design and code were created by the author, who reserves all related rights. Please do not copy, republish or use them commercially without permission. The games you play are yours to use and share. Apple, iPhone, iPad, Mac, App Store and TestFlight are trademarks of Apple Inc.</p>
+
+  <h2>责任限制 <span class="en-title" lang="en">Limitation of liability</span></h2>
+  <p>本 App 及其内容按「现状」提供。在适用法律允许的范围内，我们不作任何明示或默示的保证；对于因使用或无法使用本 App 而产生的间接、附带或后果性损失（包括棋谱和进度的丢失），作者不承担责任。棋谱和进度只保存在你的设备上，重要的棋谱请导出留底。</p>
+  <p class="en" lang="en">The app and its content are provided “as is.” To the extent permitted by applicable law, we make no warranties, express or implied, and the author is not liable for any indirect, incidental or consequential loss arising from the use of, or inability to use, the app, including loss of games or progress. They exist only on your device, so export any game you want to keep.</p>
+
+  <h2>条款变更 <span class="en-title" lang="en">Changes</span></h2>
+  <p>如果本条款有变化，我们会在本页公布新版本并更新生效日期。</p>
+  <p class="en" lang="en">If these terms change, we will post the new version on this page and update the effective date.</p>
+
+  <h2>联系我们 <span class="en-title" lang="en">Contact</span></h2>
+  <p><a href="mailto:dongxiyunei@gmail.com?subject=%E6%88%90%E4%BA%94%20Fifth%20Stone%20%E6%9D%A1%E6%AC%BE">dongxiyunei@gmail.com</a></p>
+
+  <footer>
+    <a href="./">支持 Support</a><a href="privacy.html">隐私政策 Privacy</a>
+    <p>© 2026 Dongyu Tian</p>
+  </footer>
+</main>
+</body>
+</html>
