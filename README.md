@@ -1,6 +1,6 @@
 # fifthstone-support
 
-《成五》（Fifth Stone: Gomoku & Renju）iPhone / iPad / Mac App 的支持页、隐私政策和使用条款，纯静态 HTML（无脚本、无统计、不引用外部资源），由 GitHub Pages 发布在 https://teancum.me/fifthstone-support/ 。
+《成五 - 五子棋教学》（Fifth Stone: Learn Gomoku）iPhone / iPad / Mac App 的支持页、隐私政策和使用条款，纯静态 HTML（无脚本、无统计、不引用外部资源），由 GitHub Pages 发布在 https://teancum.me/fifthstone-support/ 。
 
 App Store Connect / TestFlight 里的「技术支持网址」填 `https://teancum.me/fifthstone-support/`，「隐私政策网址」填 `https://teancum.me/fifthstone-support/privacy.html`。App 的「设置 › 关于」也链接到这两页。
 
